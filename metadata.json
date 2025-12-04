@@ -1,0 +1,7 @@
+{
+  "name": "NutriSnap",
+  "description": "An intelligent, aesthetic AI calorie tracker that identifies food from text or photos to help you meet your nutritional goals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
