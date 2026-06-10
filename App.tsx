@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { AreaChart, Area, Tooltip, ResponsiveContainer } from 'recharts';
+import { Analytics } from '@vercel/analytics/react';
 import { FoodItem, DailyGoal, MacroNutrients, MealType, UserInfo, ActivityLevel, NutrientInfo } from './types';
 import { MacroChart } from './components/MacroChart';
 import { Card } from './components/ui/Card';
@@ -727,6 +728,7 @@ const App: React.FC = () => {
         onAdd={handleAddFood}
         isDarkMode={isDarkMode}
       />
+      <Analytics />
     </div>
   );
 };
